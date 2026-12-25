@@ -335,10 +335,13 @@ Initial Branch Coverage, Final Line Coverage, Final Function Coverage, and Final
 
 ## Check List
 
+This lists the modules files that have some test function associated with them. It
+does not imply they are fully tested or functional yet.
+
 ### Phase 1: Utilities
 
-- [ ] 1-1 config.py
-- [ ] 1-2 logger.py
+- [x] 1-1 config.py
+- [x] 1-2 logger.py
 - [ ] 1-3 util/check.py
 - [ ] 1-4 util/datautils.py
 - [ ] 1-5 util/fitsutils.py
@@ -349,10 +352,10 @@ Initial Branch Coverage, Final Line Coverage, Final Function Coverage, and Final
 
 ### Phase 2: RAW File Processing
 
-- [ ] 2-1 RawConv.py
-- [ ] 2-2 api/grey.py
-- [ ] 2-3 api/rgb.py
-- [ ] 2-4 api/split.py
+- [x] 2-1 RawConv.py
+- [x] 2-2 api/grey.py
+- [x] 2-3 api/rgb.py
+- [x] 2-4 api/split.py
 
 ### Phase 3: FITS Utility and API Modules
 

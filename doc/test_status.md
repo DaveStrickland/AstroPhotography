@@ -14,16 +14,16 @@ This file tracks the implementation status of test functions for each file in Ph
 | 1-6 util/plotting.py | [ ] |
 | 1-7 util/read.py | [ ] |
 | 1-8 util/write.py | [ ] |
-| 1-9 logger.py | [ ] |
+| 1-9 logger.py | [x] |
 
 ## Phase 2: RAW File Processing
 
 | File | Checkbox |
 |------|----------|
-| 2-1 RawConv.py | [ ] |
-| 2-2 api/grey.py | [ ] |
-| 2-3 api/rgb.py | [ ] |
-| 2-4 api/split.py | [ ] |
+| 2-1 RawConv.py | [x] |
+| 2-2 api/grey.py | [x] |
+| 2-3 api/rgb.py | [x] |
+| 2-4 api/split.py | [x] |
 
 ## Phase 3: FITS Utility and API Modules
 
@@ -63,7 +63,7 @@ This file tracks the implementation status of test functions for each file in Ph
 
 ## Test Function Summary
 
-This is maste listing all the test files and functions.
+This is master listing all the test files and functions.
 This should be updated as different phases of the test implementation are completed.
 
 It should contain a table that lists the following columns
@@ -82,11 +82,26 @@ It should contain a table that lists the following columns
 
 | Test File | Test Function | Module.Function Under Test | Status | Notes |
 | --------- | ------------- | -------------------------- | ------ | ----- |
+| test_config.py | YamlConfigTest.test_init | YamlConfig | FAILING | Missing 'files' fixture |
+| test_config.py | YamlConfigTest.test_load | YamlConfig | FAILING | Missing 'files' fixture |
+| test_logger.py | LoggerTest.test_init | Logger | WORKING |  |
+| test_logger.py | LoggerTest.test_log_info | Logger | WORKING |  |
+| test_logger.py | LoggerTest.test_log_error | Logger | WORKING |  |
+| test_api.py | GreyTest.test_convert | api.grey.convert | WORKING |  |
+| test_api.py | RGBTest.test_convert | api.rgb.convert | WORKING |  |
+| test_api.py | SplitTest.test_convert | api.split.convert | WORKING |  |
+| test_cli.py | CLITest.test_split_command | cli.split | WORKING |  |
+| test_cli.py | CLITest.test_grey_command | cli.grey | WORKING |  |
+| test_cli.py | CLITest.test_rgb_command | cli.rgb | WORKING |  |
+| test_cli.py | CLITest.test_whitebalance_command | cli.whitebalance | WORKING |  |
+| test_cli.py | CLITest.test_info_command | cli.info | WORKING |  |
+| test_core.py | RawConvTest.test_split | RawConv.split | WORKING |  |
 
 
 ## Coverage Statistics
 
 To be updated after each phase implementation:
 
-| Date/Time | Phase | Initial Line Coverage | Initial Function Coverage | Initial Branch Coverage | Final Line Coverage | Final Function Coverage | Final Branch Coverage |
-|-----------|-------|----------------------|---------------------------|------------------------|---------------------|-------------------------|----------------------|
+| Date/Time | Phase | Current Line Coverage | Current Function Coverage | Current Branch Coverage |
+|-----------|-------|----------------------|---------------------------|------------------------|
+| 2026-12-25 18:51 | Baseline | 13% | N/A | N/A |

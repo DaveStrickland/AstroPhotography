@@ -21,6 +21,9 @@ dist/
 .venv*/
 
 
+# Testing
+.coverage
+
 # Ignore Vagrant runtime files.
 .vagrant/
 
