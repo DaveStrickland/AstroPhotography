@@ -197,6 +197,8 @@ tests of that phase and begin by generating those.
 
 ### 1. Initial Assessment
 
+The following commands are run from the base directory in the repository.
+
 ```bash
 # Get baseline coverage across all modules
 python -m pytest --cov=AstroPhotography --cov-report=term-missing test/
